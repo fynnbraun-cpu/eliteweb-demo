@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<!--
+  BEISPIELPROJEKT – Demo-Website von EliteWeb Studio
+  Die Firma „Verdeon Gartenbau“ und alle Kontaktdaten sind frei erfunden.
+
+  Aufbau dieser Datei (von oben nach unten):
+  1. Demo-Hinweis   2. Kopfzeile/Menü   3. Startbereich (Hero)
+  4. Über uns       5. Leistungen       6. Galerie
+  7. Kontakt        8. Fußzeile
+-->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verdeon Gartenbau – Demo</title>
+  <meta name="description" content="Beispielprojekt von EliteWeb Studio: Demo-Website für einen fiktiven Garten- und Landschaftsbaubetrieb.">
+  <!-- Schriften von Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Unser eigenes Design -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. DEMO-HINWEIS: zeigt, dass es ein Beispielprojekt ist -->
+  <div class="demo-bar">
+    Beispielprojekt von <strong>EliteWeb Studio</strong> – Firma, Bilder und Kontaktdaten sind fiktiv.
+  </div>
+
+  <!-- 2. KOPFZEILE mit Logo und Menü -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#start" class="logo">
+        <span class="logo-name">VERDEON</span>
+        <span class="logo-sub">Garten- und Landschaftsbau</span>
+      </a>
+
+      <!-- Menü-Knopf: nur auf dem Smartphone sichtbar -->
+      <button class="menu-button" id="menuButton" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#ueber-uns">Über uns</a>
+        <a href="#leistungen">Leistungen</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#kontakt" class="btn btn-small">Beratung anfragen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. STARTBEREICH (Hero) mit großem Titel und großem Bild -->
+    <section class="hero" id="start">
+      <img class="hero-img" src="bilder/hero.svg" alt="Privatgarten mit Terrasse, Teich und Bäumen im Abendlicht">
+      <div class="container hero-content">
+        <p class="hero-kicker">Garten- und Landschaftsbau in Musterstadt</p>
+        <h1>Gärten, die bleiben.</h1>
+        <p class="hero-text">Wir planen, bauen und pflegen Gärten, in denen Sie gerne ankommen: mit sauberer Handwerksarbeit, guten Materialien und einem festen Ansprechpartner.</p>
+        <div class="hero-buttons">
+          <a href="#kontakt" class="btn btn-light">Kostenlose Erstberatung</a>
+          <a href="#galerie" class="btn btn-outline">Projekte ansehen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kurze Vorteile direkt unter dem Startbild -->
+    <section class="facts">
+      <div class="container facts-grid">
+        <div><strong>Alles aus einer Hand</strong><span>Planung, Bau und Pflege</span></div>
+        <div><strong>Festpreis-Angebot</strong><span>Klare Kosten vor Baubeginn</span></div>
+        <div><strong>Eigenes Team</strong><span>Keine wechselnden Subunternehmer</span></div>
+      </div>
+    </section>
+
+    <!-- 4. ÜBER UNS -->
+    <section class="section" id="ueber-uns">
+      <div class="container about">
+        <img class="about-img" src="bilder/ueber-uns.svg" alt="Gartenecke mit großem Solitärbaum">
+        <div class="about-text">
+          <h2>Ein Familienbetrieb mit Liebe zum Detail</h2>
+          <p>Verdeon Gartenbau ist ein inhabergeführter Betrieb aus Musterstadt. Unser Team aus Gärtnerinnen, Gärtnern und Fachkräften für Naturstein gestaltet Privatgärten, Terrassen und Außenanlagen – vom ersten Entwurf bis zur letzten Pflanze.</p>
+          <p>Wir hören zuerst zu: Wie möchten Sie Ihren Garten nutzen? Wo scheint abends die Sonne? Daraus entsteht ein Garten, der zu Ihrem Haus und zu Ihrem Alltag passt.</p>
+          <ul class="checklist">
+            <li>Persönliche Beratung direkt bei Ihnen vor Ort</li>
+            <li>Regionale Materialien und standortgerechte Pflanzen</li>
+            <li>Saubere Baustelle und verlässliche Termine</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEISTUNGEN – die Karten werden einfach untereinander kopiert -->
+    <section class="section section-light" id="leistungen">
+      <div class="container">
+        <div class="section-head">
+          <h2>Unsere Leistungen</h2>
+          <p>Ob neuer Garten, Umgestaltung oder regelmäßige Pflege – wir kümmern uns um alles.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 16l8-8 3 3-8 8H6v-3zM14 8l2-2 3 3-2 2"/></svg>
+            <h3>Gartenplanung</h3>
+            <p>Entwurf mit Skizzen und 3D-Ansicht, Pflanzplan und Lichtkonzept – passend zu Haus und Grundstück.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg>
+            <h3>Neuanlage &amp; Umgestaltung</h3>
+            <p>Erdarbeiten, Rasen, Beete und Bäume: Wir bauen Ihren Garten komplett neu oder verwandeln den alten.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h8v5H3zM13 9h8v5h-8zM3 16h5v4H3zM10 16h11v4H10zM6 4h12v3H6z"/></svg>
+            <h3>Terrassen &amp; Wege</h3>
+            <p>Naturstein, Keramik oder Holz – präzise verlegt, mit sauberem Gefälle und langlebigem Unterbau.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+            <h3>Wasser im Garten</h3>
+            <p>Teiche, Wasserbecken und Quellsteine, die Ruhe in Ihren Garten bringen – auf Wunsch mit Beleuchtung.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-6M12 14a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20h14"/></svg>
+            <h3>Bepflanzung</h3>
+            <p>Stauden, Gehölze und Hecken, die zum Standort passen und zu jeder Jahreszeit etwas zu bieten haben.</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8M4 3v4a2 2 0 0 0 4 0V3M6 11v10M16 3c-2 0-3 2-3 5s1 4 3 4v9"/></svg>
+            <h3>Gartenpflege</h3>
+            <p>Rasen, Hecken- und Gehölzschnitt, Laub und Winterdienst – einmalig oder mit Pflegevertrag.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GALERIE – ein Klick auf ein Bild öffnet die große Ansicht -->
+    <section class="section" id="galerie">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bildergalerie</h2>
+          <p>Eine Auswahl unserer Gärten. Klicken Sie auf ein Bild, um es groß anzusehen.</p>
+        </div>
+        <div class="gallery">
+          <button class="gallery-item gallery-wide"><img src="bilder/galerie-1.svg" alt="Formaler Garten mit Buchskugeln und Hecken"><span>Formaler Garten, Musterstadt</span></button>
+          <button class="gallery-item"><img src="bilder/galerie-2.svg" alt="Natursteinterrasse mit Pflanzkübeln"><span>Natursteinterrasse</span></button>
+          <button class="gallery-item"><img src="bilder/galerie-3.svg" alt="Wasserbecken mit Quellstein und Gräsern"><span>Wasserbecken mit Quellstein</span></button>
+          <button class="gallery-item gallery-wide"><img src="bilder/galerie-4.svg" alt="Kiesweg durch eine Blumenwiese"><span>Weg durch die Blumenwiese</span></button>
+          <button class="gallery-item"><img src="bilder/galerie-5.svg" alt="Garten mit Wegebeleuchtung am Abend"><span>Gartenbeleuchtung am Abend</span></button>
+          <button class="gallery-item gallery-wide"><img src="bilder/galerie-6.svg" alt="Trockenmauer aus Naturstein mit Staudenbeet"><span>Trockenmauer mit Staudenbeet</span></button>
+        </div>
+        <p class="note">Hinweis: Die Bilder sind Illustrationen und Platzhalter für echte Projektfotos.</p>
+      </div>
+    </section>
+
+    <!-- Große Bildansicht (Lightbox) für die Galerie -->
+    <dialog class="lightbox" id="lightbox" aria-label="Bildansicht">
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxText"></p>
+      <button class="lb-btn lb-close" id="lbClose" aria-label="Schließen">×</button>
+      <button class="lb-btn lb-prev" id="lbPrev" aria-label="Vorheriges Bild">‹</button>
+      <button class="lb-btn lb-next" id="lbNext" aria-label="Nächstes Bild">›</button>
+    </dialog>
+
+    <!-- 7. KONTAKT mit Beispiel-Kontaktdaten und Formular -->
+    <section class="section section-dark" id="kontakt">
+      <div class="container contact">
+        <div>
+          <h2>Lassen Sie uns über Ihren Garten sprechen</h2>
+          <p>Schreiben Sie uns oder rufen Sie an. Wir melden uns innerhalb von zwei Werktagen.</p>
+          <ul class="contact-list">
+            <li><span>Telefon</span>0123 456 789 0</li>
+            <li><span>E-Mail</span>info@verdeon-gartenbau.example</li>
+            <li><span>Adresse</span>Musterstraße 12, 12345 Musterstadt</li>
+            <li><span>Bürozeiten</span>Mo–Fr, 8–17 Uhr</li>
+          </ul>
+          <p class="note note-light">Alle Kontaktdaten sind Beispieldaten.</p>
+        </div>
+
+        <form class="form" id="contactForm">
+          <div class="form-row">
+            <label for="name">Name *</label>
+            <input id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">E-Mail *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="topic">Worum geht es?</label>
+            <select id="topic" name="topic">
+              <option>Neuer Garten</option>
+              <option>Umgestaltung</option>
+              <option>Terrasse &amp; Wege</option>
+              <option>Gartenpflege</option>
+              <option>Etwas anderes</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Ihre Nachricht</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-light btn-full">Anfrage senden</button>
+          <p class="form-success" id="formSuccess" role="status" hidden>Vielen Dank! (Demo: Es wurde nichts verschickt.)</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FUSSZEILE -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo-name">VERDEON</span>
+      <span>© 2026 Verdeon Gartenbau (fiktive Firma)</span>
+      <span>Beispielprojekt – Webdesign: EliteWeb Studio</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
